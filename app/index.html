@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deal Radar — Real Black Friday Deals, Checked Nov 27, 2026</title>
+<meta name="description" content="Fifteen real Black Friday deals, each checked against its store on Nov 27, 2026, with sale price, usual price, discount and an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="kicker">BLACK FRIDAY · NOV 27, 2026 · PRICES CHECKED TODAY</p>
+    <h1>Deal Radar</h1>
+    <p class="tagline">Real Black Friday deals, checked by hand — with the receipt to prove it. Every price was read at its store on Black Friday itself, and every deal carries an honest verdict: a new low, a strong price, or a headline saving that needs a second look.</p>
+    <dl class="stats">
+      <div><dt>Verified deals</dt><dd id="stat-deals">–</dd></div>
+      <div><dt>Total savings if you bought one of each</dt><dd id="stat-savings">–</dd></div>
+      <div><dt>Stores checked</dt><dd id="stat-stores">–</dd></div>
+    </dl>
+  </div>
+</header>
+
+<main>
+  <section id="controls" class="controls" aria-label="Find a deal">
+    <div class="control-row">
+      <label class="search-label">Search
+        <input id="search" type="search" placeholder="Try “airpods”, “vacuum”, “laptop”…">
+      </label>
+      <label>Category
+        <select id="category"></select>
+      </label>
+      <label>Store
+        <select id="store"></select>
+      </label>
+      <label>Discount
+        <select id="discount"></select>
+      </label>
+      <label>Sort
+        <select id="sort"></select>
+      </label>
+      <button id="clear-filters" type="button">Clear</button>
+    </div>
+  </section>
+
+  <p id="summary" class="summary"></p>
+  <div id="grid" class="grid"></div>
+  <section id="detail" hidden></section>
+
+  <section class="method">
+    <h2>How every deal was checked</h2>
+    <p id="checked-note"></p>
+    <ul>
+      <li><strong>Real prices only.</strong> Each deal names its product, its store, a link to that product at the store, the sale price, the usual price and the source where the price was read. Nothing is listed from memory or from a guess.</li>
+      <li><strong>The discount is computed, never typed.</strong> The percentage on each card is calculated from the sale and usual prices, so the maths always adds up.</li>
+      <li><strong>An honest verdict on every deal.</strong> <span class="verdict verdict-new-low">REAL DEAL · NEW LOW</span> means the lowest price the sources have ever tracked. <span class="verdict verdict-strong">REAL DEAL · STRONG PRICE</span> means a genuine cut below the usual selling price. <span class="verdict verdict-caution">CHECK THE FINE PRINT</span> means the headline saving overstates it — an inflated list price or a “comparable value” — so judge it by the sale price.</li>
+      <li><strong>What counts as “usual”.</strong> For Best Buy, the reference is the store’s own “comparable value” where it says so; the deal page says so on the card. For Amazon and Walmart, it is the list price the store or the reporting source gives.</li>
+    </ul>
+    <p class="disclaimer">Deal Radar is an independent finder, not affiliated with Amazon, Best Buy, Walmart, Apple, Sony, HP, TCL, Dyson, Shark, Ninja, KitchenAid or ecobee. Store links are plain links to the product pages — no tracking, no affiliate codes. Prices were live when checked and can change or sell out; confirm the price in your cart before you pay.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Deal Radar · Black Friday 2026 · 15 deals checked Nov 27, 2026, 1:06 PM UTC · Built as a static site — it runs entirely from its own files, with no network requests.</p>
+</footer>
+</body>
+</html>
